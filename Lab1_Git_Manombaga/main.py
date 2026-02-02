@@ -1,3 +1,3 @@
-print("Lab1:Version Control")
-print("Author:Zainier Emannuel E. Manombaga")
-print("Student Id: TUPM-25-3683")
+print("Lab 1: Version Control")
+print("Author: Zainier Emannuel E. Manombaga")
+print ("Student ID: TUPM-ID-3683")
